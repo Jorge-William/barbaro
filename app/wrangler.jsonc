@@ -17,5 +17,11 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "barbario.jorgewilliam.com.br",
+      "custom_domain": true
+    }
+  ]
 }
